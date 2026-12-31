@@ -16,3 +16,19 @@ updates:
       guide-dependencies-maven:
         patterns:
           - "*"
+
+  - package-ecosystem: "gradle"
+    directories:
+      - "/"
+    ignore:
+      - dependency-name: "*"
+        update-types:
+          - version-update:semver-major
+          - version-update:semver-minor
+    schedule:
+      interval: "monthly"
+    target-branch: "main"
+    groups:
+      guide-dependencies-gradle:
+        patterns:
+          - "*"
